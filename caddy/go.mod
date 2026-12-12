@@ -1,8 +1,6 @@
 module github.com/dunglas/mercure/caddy
 
-go 1.21
-
-toolchain go1.22.0
+go 1.25
 
 retract (
 	v0.14.7 // CI problem
@@ -94,7 +92,7 @@ require (
 	github.com/jackc/pgtype v1.14.1 // indirect
 	github.com/jackc/pgx/v4 v4.18.1 // indirect
 	github.com/kevburnsjr/skipfilter v0.0.1 // indirect
-	github.com/klauspost/compress v1.17.4 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/klauspost/cpuid/v2 v2.2.6 // indirect
 	github.com/libdns/libdns v0.2.1 // indirect
 	github.com/magiconair/properties v1.8.7 // indirect
