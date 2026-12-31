@@ -1,8 +1,6 @@
 module github.com/dunglas/mercure
 
-go 1.21
-
-toolchain go1.22.0
+go 1.25.0
 
 retract (
 	v0.14.7 // CI problem
@@ -64,7 +62,7 @@ require (
 	golang.org/x/exp v0.0.0-20240404231335-c0f41cb1a7a0 // indirect
 	golang.org/x/net v0.24.0 // indirect
 	golang.org/x/sys v0.19.0 // indirect
-	golang.org/x/text v0.14.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	google.golang.org/protobuf v1.33.0 // indirect
 	gopkg.in/ini.v1 v1.67.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
